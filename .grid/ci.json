@@ -1,0 +1,14 @@
+{
+  "v": 1,
+  "lanes": {
+    "unit": {
+      "image": "py311",
+      "deps": {"node": true, "npm": true},
+      "cores": 4,
+      "mem_gb": 8,
+      "wall_s": 900,
+      "count": "junit",
+      "default": true
+    }
+  }
+}

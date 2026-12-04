@@ -27,3 +27,6 @@ test-results/
 
 # Claude Code
 .claude/
+
+# Grid lane output (.grid/ci.json)
+out/

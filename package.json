@@ -10,6 +10,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:unit": "vitest run --exclude 'src/**/*.visual.test.jsx'",
+    "test:grid": "vitest run --exclude 'src/**/*.visual.test.jsx' --reporter=default --reporter=junit --outputFile.junit=out/junit.xml",
     "test:visual": "docker compose -f docker/docker-compose.test.yml run --rm visual-tests",
     "test:visual:update": "docker compose -f docker/docker-compose.test.yml run --rm visual-tests-update",
     "test:visual:local": "vitest run --config vitest.browser.config.js",
